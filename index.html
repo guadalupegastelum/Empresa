@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoVida – Transformando residuos en un futuro mejor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+<nav>
+  <a href="#" class="nav-logo">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M21 3C21 3 11 5 6 12C3 17 5 21 5 21C5 21 7 19 11 17C10 20 12 22 12 22C12 22 14 18 16 14C18 10 21 3 21 3Z" fill="#AED581"/>
+    </svg>
+    EcoVida
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#proceso">Proceso</a></li>
+    <li><a href="#equipo">Equipo</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+
+  <button class="nav-cta" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">
+    Únete al cambio
+  </button>
+</nav>
+
+
+
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+
+    <!-- Texto principal -->
+    <div>
+      <p class="hero-eyebrow">♻️ Reciclaje · Innovación · Comunidad</p>
+      <h1 class="hero-title">Residuos que se <span>convierten</span> en vida</h1>
+      <p class="hero-sub">
+        Transformamos plásticos y electrónicos desechados en productos ecológicos útiles,
+        generando empleo y conciencia ambiental en nuestra comunidad.
+      </p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn-primary">Ver productos</a>
+        <a href="#nosotros" class="btn-outline">Conocer más</a>
+      </div>
+    </div>
+
+    <!-- Tarjetas de estadísticas (visible en desktop) -->
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-icon">🌍</div>
+        <div class="hero-card-num">10</div>
+        <div class="hero-card-label">empleos directos generados</div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">♻️</div>
+        <div class="hero-card-num">5+</div>
+        <div class="hero-card-label">líneas de producto reciclado</div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">🏫</div>
+        <div class="hero-card-num">0</div>
+        <div class="hero-card-label">residuos desperdiciados</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<div class="stats-bar">
+  <div class="stat-item">
+    <strong>$15,000</strong>
+    <span>Capital inicial</span>
+  </div>
+  <div class="stat-item">
+    <strong>10</strong>
+    <span>Colaboradores</span>
+  </div>
+  <div class="stat-item">
+    <strong>5+</strong>
+    <span>Productos ecológicos</span>
+  </div>
+  <div class="stat-item">
+    <strong>3</strong>
+    <span>Servicios comunitarios</span>
+  </div>
+</div>
+
+
+
+<section id="nosotros">
+  <div class="section-inner">
+
+    <p class="section-eyebrow reveal">Sobre EcoVida</p>
+    <h2 class="section-title reveal">El problema existe. <br>Nosotros lo resolvemos.</h2>
+    <p class="section-lead reveal">
+      La contaminación por residuos plásticos y electrónicos es una realidad en calles,
+      ríos y áreas verdes. EcoVida no solo los recoge — los convierte en valor.
+    </p>
+
+    <!-- Problema vs Solución -->
+    <div class="problem-grid">
+      <div class="problem-block reveal">
+        <span class="tag">El problema</span>
+        <h3>Residuos sin destino</h3>
+        <p>
+          Toneladas de plástico y desechos electrónicos terminan en espacios públicos cada año,
+          dañando ecosistemas y afectando la salud de las comunidades.
+        </p>
+      </div>
+      <div class="problem-block reveal" style="background: #E8F5E9;">
+        <span class="tag solution">Nuestra solución</span>
+        <h3>Reciclaje con propósito</h3>
+        <p>
+          Recolectamos, clasificamos y transformamos esos materiales en productos útiles y ecológicos,
+          creando un ciclo sostenible de valor para las personas y el planeta.
+        </p>
+      </div>
+    </div>
+
+    <!-- Misión, Visión, Eslogan -->
+    <div style="display: flex; gap: 3rem; margin-top: 3rem; flex-wrap: wrap;">
+      <div class="reveal">
+        <p style="font-family:'Playfair Display',serif; font-size:1.1rem; font-weight:700; color:var(--forest); margin-bottom:.5rem;">Misión</p>
+        <p style="color:var(--muted); font-size:.95rem; line-height:1.7; max-width:300px;">
+          Contribuir al cuidado del medio ambiente creando productos ecológicos de calidad
+          y promoviendo una cultura sostenible.
+        </p>
+      </div>
+      <div class="reveal">
+        <p style="font-family:'Playfair Display',serif; font-size:1.1rem; font-weight:700; color:var(--forest); margin-bottom:.5rem;">Visión</p>
+        <p style="color:var(--muted); font-size:.95rem; line-height:1.7; max-width:300px;">
+          Ser reconocida a nivel local y nacional por innovar en soluciones ecológicas
+          y reducir el impacto ambiental.
+        </p>
+      </div>
+      <div class="reveal">
+        <p style="font-family:'Playfair Display',serif; font-size:1.1rem; font-weight:700; color:var(--forest); margin-bottom:.5rem;">Eslogan</p>
+        <p style="color:var(--muted); font-size:.95rem; line-height:1.7; max-width:300px; font-style:italic;">
+          "Transformando residuos en un futuro mejor."
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="products-section" id="productos">
+  <div class="section-inner">
+
+    <p class="section-eyebrow reveal">Lo que hacemos</p>
+    <h2 class="section-title reveal" style="color: var(--white);">Productos y servicios</h2>
+    <p class="section-lead reveal">Cada pieza cuenta una historia de transformación. De residuo a recurso.</p>
+
+    <div class="products-grid">
+      <div class="product-card reveal">
+        <div class="product-icon">🌿</div>
+        <h3>Macetas recicladas</h3>
+        <p>Fabricadas con plástico recuperado. Ideales para hogares, escuelas y oficinas.</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="product-icon">🗂️</div>
+        <h3>Organizadores de escritorio</h3>
+        <p>Funcionales y estéticos, hechos 100% con materiales reutilizados.</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="product-icon">👜</div>
+        <h3>Bolsas reutilizables</h3>
+        <p>Una alternativa real al plástico de un solo uso, durable y ecológica.</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="product-icon">🪑</div>
+        <h3>Bancas y muebles</h3>
+        <p>Mobiliario ecológico para espacios públicos y privados.</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="product-icon">🎨</div>
+        <h3>Decoraciones eco</h3>
+        <p>Arte y decoración con materiales reciclados para hogares y negocios.</p>
+      </div>
+      <div class="product-card reveal" style="border-color: rgba(249,168,37,.3); background: rgba(249,168,37,.08);">
+        <div class="product-icon">📚</div>
+        <h3>Talleres de reciclaje</h3>
+        <p>Educación ambiental práctica en escuelas y comunidades de la región.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="process-section" id="proceso">
+  <div class="section-inner">
+
+    <p class="section-eyebrow reveal">Cómo lo hacemos</p>
+    <h2 class="section-title reveal">Del residuo al producto</h2>
+    <p class="section-lead reveal">Un proceso cuidadoso que garantiza calidad ecológica en cada artículo que fabricamos.</p>
+
+    <div class="process-steps">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h4>Recolección</h4>
+        <p>Recogemos residuos reciclables en la comunidad</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">2</div>
+        <h4>Clasificación</h4>
+        <p>Separamos y limpiamos los materiales</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">3</div>
+        <h4>Diseño</h4>
+        <p>Creamos prototipos ecológicos innovadores</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">4</div>
+        <h4>Fabricación</h4>
+        <p>Producimos con materiales reciclados</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">5</div>
+        <h4>Empaque</h4>
+        <p>Embalaje 100% ecológico y etiquetado</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">6</div>
+        <h4>Distribución</h4>
+        <p>Venta y entrega al cliente final</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="foda-section">
+  <div class="section-inner">
+
+    <p class="section-eyebrow reveal">Análisis estratégico</p>
+    <h2 class="section-title reveal" style="color: var(--white);">FODA de EcoVida</h2>
+
+    <div class="foda-grid reveal">
+      <div class="foda-cell">
+        <h3>💪 Fortalezas</h3>
+        <ul>
+          <li>Productos ecológicos e innovadores</li>
+          <li>Bajo costo de materiales</li>
+          <li>Impacto positivo en el medio ambiente</li>
+        </ul>
+      </div>
+      <div class="foda-cell">
+        <h3>🚀 Oportunidades</h3>
+        <ul>
+          <li>Mayor interés por productos sostenibles</li>
+          <li>Apoyo de programas ambientales</li>
+          <li>Crecimiento de la cultura ecológica</li>
+        </ul>
+      </div>
+      <div class="foda-cell">
+        <h3>⚠️ Debilidades</h3>
+        <ul>
+          <li>Poca inversión inicial</li>
+          <li>Necesidad de capacitación técnica</li>
+        </ul>
+      </div>
+      <div class="foda-cell">
+        <h3>🛡️ Amenazas</h3>
+        <ul>
+          <li>Competencia de productos industriales</li>
+          <li>Falta de cultura de reciclaje en algunos sectores</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="team-section" id="equipo">
+  <div class="section-inner">
+
+    <p class="section-eyebrow reveal">Las personas detrás</p>
+    <h2 class="section-title reveal">Nuestro equipo</h2>
+    <p class="section-lead reveal">
+      Grupo 614 — cinco jóvenes con una visión: demostrar que la innovación ecológica nace desde las comunidades.
+    </p>
+
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-avatar">EA</div>
+        <h4>Erick Alonso Landeros Soto</h4>
+        <p>Fundador</p>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">JA</div>
+        <h4>Jesús Antonio Torrecillas Pérez</h4>
+        <p>Fundador</p>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">JG</div>
+        <h4>Jesús Guadalupe Gastelum Orozco</h4>
+        <p>Fundador</p>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">JO</div>
+        <h4>Jesús Alejandro Ojeda Núñez</h4>
+        <p>Fundador</p>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar">ÁD</div>
+        <h4>Ángel Daniel Cervera Flores</h4>
+        <p>Fundador</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="contact-section" id="contacto">
+  <div class="section-inner">
+    <div class="contact-inner">
+
+      <p class="section-eyebrow">Únete al movimiento</p>
+      <h2 class="section-title">¿Tienes residuos?<br>Nosotros los transformamos.</h2>
+      <p class="section-lead">
+        Escríbenos si quieres participar en nuestras campañas, comprar productos
+        o llevar talleres de reciclaje a tu escuela o negocio.
+      </p>
+
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo electrónico" required />
+        <input type="text" placeholder="Asunto (productos / talleres / reciclaje / otro)" />
+        <textarea placeholder="Cuéntanos cómo podemos ayudarte..."></textarea>
+        <button type="submit" class="btn-primary">Enviar mensaje 🌿</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <div class="footer-logo">Eco<span>Vida</span></div>
+  <p class="footer-slogan">"Transformando residuos en un futuro mejor."</p>
+  <p>© 2025 EcoVida · CONALEP · Emprendimiento e Innovación · Grupo 614</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
